@@ -17,7 +17,6 @@ A beautiful and responsive task management application built with Flutter.
 1. **Clone repository**
    ```bash
    git clone https://github.com/harshitsagar/mini-task-manager-app.git
-   cd mini_task_manager_app
 
 2. **Install dependencies**
    ```bash
