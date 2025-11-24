@@ -5,7 +5,6 @@ A beautiful and responsive task management application built with Flutter.
 ## 🚀 Features
 
 - ✅ Create, Read, Update, Delete tasks
-- 🎨 Beautiful UI with blue theme
 - 📱 Responsive design
 - 💾 Local storage with Get Storage
 - 🏗 Clean Architecture with BLoC
